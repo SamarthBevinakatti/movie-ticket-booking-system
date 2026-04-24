@@ -1,0 +1,11 @@
+{
+  "name": "cinema-booking-system",
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "seed": "cd server && node seed.js",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "npm run server & npm run client"
+  }
+}
